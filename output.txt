@@ -1,0 +1,23 @@
+<KEYWORD , int>
+<IDENTIFIER , main>
+<SYMBOL , (>
+<SYMBOL , )>
+<SYMBOL , {>
+<UNKNOWN , >
+<KEYWORD , int>
+<IDENTIFIER , a>
+<OPERATOR , =>
+<NUMBER , 10>
+<SYMBOL , ;>
+<UNKNOWN , >
+<KEYWORD , float>
+<IDENTIFIER , b>
+<OPERATOR , =>
+<NUMBER , 20>
+<SYMBOL , ;>
+<UNKNOWN , >
+<KEYWORD , return>
+<IDENTIFIER , a>
+<SYMBOL , ;>
+<UNKNOWN , >
+<SYMBOL , }>
